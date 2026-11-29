@@ -68,6 +68,6 @@ Because how something looks matters as much as how it works.
 
 ## 📫 Let's connect
 
-[LinkedIn](https://www.linkedin.com/in/zoraizlajwer/) · [Portfolio](https://zoraizlajwer.github.io) · [Instagram](https://www.instagram.com/zoraizlajwer/)
+[LinkedIn](https://www.linkedin.com/in/zoraizlajwer/) · [Portfolio](https://zoraizlajwer.github.io)
 
 *Geospatial data, real-world problems, and the occasional taskbar widget.* ✨
