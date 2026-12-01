@@ -63,9 +63,10 @@ Because how something looks matters as much as how it works.
 
 <!--
 ### 📝 Log
-<!-- Add a new line at the top each time you finish something -->
+Add a new line at the top each time you finish something
 - **Nov 2026**: Spotibar v3.0 released
 - **Jul 2026**: Completed NASA ARSET Fundamentals of Remote Sensing
+
 -->
 ---
 
