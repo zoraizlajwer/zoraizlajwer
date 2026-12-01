@@ -48,7 +48,9 @@ Because how something looks matters as much as how it works.
 ## 🛠️ Tools I use
 
 **GIS & Remote Sensing:** Google Earth Engine · ArcGIS Pro · QGIS · ERDAS IMAGINE · Agisoft Metashape · PostGIS
+
 **Code:** Python · JavaScript · R · HTML/CSS · Git
+
 **Design & Customization:** Rainmeter · Windows 11 styling
 
 ---
@@ -59,11 +61,12 @@ Because how something looks matters as much as how it works.
 - 🛰️ Learning more remote sensing: finished NASA ARSET *Fundamentals of Remote Sensing* and several Esri courses
 - 🔭 Looking for GIS analyst and cartography opportunities, internships and remote work included
 
+<!--
 ### 📝 Log
 <!-- Add a new line at the top each time you finish something -->
 - **Nov 2026**: Spotibar v3.0 released
 - **Jul 2026**: Completed NASA ARSET Fundamentals of Remote Sensing
-
+-->
 ---
 
 ## 📫 Let's connect
